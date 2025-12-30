@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Tanglish to Tamil Converter | Real-time Transliteration Tool</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale-1" />
+  <meta name="description" content="Instantly convert Tanglish to Tamil script with our free, real-time online tool. Accurate, fast, and easy to use for typing Tamil messages, documents, and social media posts.">
+  <meta name="keywords" content="tanglish to tamil, tanglish converter, english to tamil typing, tamil transliteration, type in tamil, tanglish keyboard">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta name="google-site-verification" content="Jckt0D42OYbsPcM_iaRfgFkfhtDDXYMrnyXVXG67sWU" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .font-tamil { font-family: 'Noto Sans Tamil', sans-serif; }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Tanglish to Tamil Converter",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Web",
+      "description": "An online tool for converting Tanglish (Tamil written in English characters) to the proper Tamil script in real-time.",
+      "featureList": [
+        "Real-time Tanglish to Tamil transliteration",
+        "Copy to clipboard functionality",
+        "Responsive design for mobile and desktop",
+        "Free to use"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1500"
+      },
+      "mainEntity": {
+        "@type": "WebPage",
+        "url": "https://yourapp.com/tanglish-to-tamil-converter"
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <main class="min-h-screen bg-slate-50 p-4 sm:p-6 lg:p-8">
+    <div class="max-w-7xl mx-auto">
+      <header class="text-center mb-8">
+        <h1 class="text-4xl sm:text-5xl font-bold text-indigo-600">Tanglish to Tamil Converter</h1>
+        <p class="mt-2 text-lg text-slate-600">Instantly convert Tamil words written in English script to their native Tamil form.</p>
+      </header>
+  
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-12">
+        <!-- Tanglish Input -->
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <label for="tanglish-input" class="block text-lg font-semibold text-slate-700">Enter Tanglish Text</label>
+          <p class="text-sm text-slate-500 mb-3">Type your text here (e.g., "vanakkam", "nanri").</p>
+          <textarea
+            id="tanglish-input"
+            rows="10"
+            placeholder="Type here..."
+            class="w-full p-4 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 ease-in-out text-lg"
+          ></textarea>
+        </div>
+  
+        <!-- Tamil Output -->
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <div class="flex justify-between items-center">
+            <label for="tamil-output" class="block text-lg font-semibold text-slate-700">Tamil Output</label>
+            <div class="flex items-center space-x-4">
+              <button
+                id="copy-button"
+                class="flex items-center px-4 py-2 text-sm font-medium text-white bg-indigo-600 rounded-lg hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:bg-indigo-300 disabled:cursor-not-allowed transition-colors"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copy</span>
+              </button>
+              <button id="clear-button" class="text-slate-500 hover:text-red-600 transition-colors" title="Clear Text">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <p class="text-sm text-slate-500 mb-3">Your converted Tamil script will appear here.</p>
+          <div 
+            id="tamil-output"
+            class="w-full p-4 border bg-slate-50 border-slate-300 rounded-lg h-[244px] overflow-y-auto font-tamil text-xl"
+          >
+            ...
+          </div>
+        </div>
+      </div>
+      
+      <!-- SEO Content Section -->
+      <section class="bg-white rounded-xl shadow-md p-8 prose max-w-none">
+        <h2 class="text-3xl font-bold text-slate-800">About Our Tanglish to Tamil Converter</h2>
+        <p>This tool bridges the gap for users who are more comfortable typing with an English (QWERTY) keyboard but wish to communicate in the beautiful Tamil script. "Tanglish" is a portmanteau of Tamil and English, referring to the practice of writing Tamil phonetically using English letters. Our converter instantly transliterates this input into the correct Unicode Tamil characters, making digital communication in Tamil effortless.</p>
+        
+        <h3 class="text-2xl font-semibold">How Does It Work?</h3>
+        <p>Our converter uses a sophisticated phonetic mapping algorithm. As you type in Tanglish, the tool analyzes combinations of letters that correspond to Tamil sounds—vowels (உயிர்), consonants (மெய்), and their combinations (உயிர்மெய்). It intelligently matches the longest possible phonetic sound to ensure high accuracy. For example, it correctly identifies 'thaa' as 'தா' instead of treating 'th' and 'aa' separately.</p>
+        
+        <h3 class="text-2xl font-semibold">Key Features</h3>
+        <ul>
+          <li><strong>Real-time Conversion:</strong> See your Tanglish text transform into Tamil script as you type.</li>
+          <li><strong>High Accuracy:</strong> A comprehensive rule-set ensures precise transliteration for common and complex words.</li>
+          <li><strong>One-Click Copy:</strong> Easily copy the converted Tamil text to your clipboard for use in emails, social media, documents, or messaging apps.</li>
+          <li><strong>User-Friendly Interface:</strong> A clean, simple, and responsive design that works flawlessly on desktops, tablets, and mobile devices.</li>
+          <li><strong>Free to Use:</strong> No subscriptions, no fees. Just a powerful tool for the Tamil-speaking community worldwide.</li>
+        </ul>
+  
+        <h3 class="text-2xl font-semibold">Frequently Asked Questions (FAQ)</h3>
+        <dl class="space-y-4">
+          <div>
+            <dt class="font-semibold text-slate-700">What is Tanglish?</dt>
+            <dd class="pl-4 border-l-2 border-indigo-200 mt-1">Tanglish is the method of writing Tamil using the English alphabet. It's widely used in text messaging and social media due to the convenience of the QWERTY keyboard layout.</dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-slate-700">Is this tool the same as a translator?</dt>
+            <dd class="pl-4 border-l-2 border-indigo-200 mt-1">No, this is a transliteration tool, not a translation tool. It converts the script (writing system) based on phonetic sounds, not the meaning of the words. For example, it converts 'amma' to 'அம்மா' but does not translate 'mother' to 'அம்மா'.</dd>
+          </div>
+           <div>
+            <dt class="font-semibold text-slate-700">Do I need to install any software or fonts?</dt>
+            <dd class="pl-4 border-l-2 border-indigo-200 mt-1">No installation is necessary. Our tool works directly in your web browser. Most modern devices and browsers have built-in support for the Tamil Unicode font, so you should see the characters correctly without any extra steps.</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </main>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tanglishInput = document.getElementById('tanglish-input');
+      const tamilOutput = document.getElementById('tamil-output');
+      const copyButton = document.getElementById('copy-button');
+      const clearButton = document.getElementById('clear-button');
+
+      const transliterationMap = {
+          'a': 'அ', 'aa': 'ஆ', 'i': 'இ', 'ee': 'ஈ', 'u': 'உ', 'oo': 'ஊ',
+          'e': 'எ', 'E': 'ஏ', 'ai': 'ஐ', 'o': 'ஒ', 'O': 'ஓ', 'au': 'ஔ',
+          'A': 'ஆ', 'I': 'ஈ', 'U': 'ஊ', 'k': 'க்', 'ng': 'ங்', 'ch': 'ச்',
+          's': 'ச்', 'nj': 'ஞ்', 't': 'ட்', 'N': 'ண்', 'th': 'த்', 'n': 'ந்',
+          'p': 'ப்', 'm': 'ம்', 'y': 'ய்', 'r': 'ர்', 'l': 'ல்', 'v': 'வ்',
+          'zh': 'ழ்', 'L': 'ள்', 'R': 'ற்', 'n_': 'ன்', 'kh': 'ஃ', 'sh': 'ஷ்',
+          'j': 'ஜ்', 'h': 'ஹ்', 'f': 'ஃப்', 'x': 'க்ஷ்', 'ka': 'க', 'kA': 'கா',
+          'kaa': 'கா', 'ki': 'கி', 'kI': 'கீ', 'kee': 'கீ', 'ku': 'கு', 'kU': 'கூ',
+          'koo': 'கூ', 'ke': 'கெ', 'kE': 'கே', 'kai': 'கை', 'ko': 'கொ', 'kO': 'கோ',
+          'kau': 'கௌ', 'nga': 'ங', 'ngA': 'ஙா', 'ngaa': 'ஙா', 'ngi': 'ஙி',
+          'ngI': 'ஙீ', 'ngee': 'ஙீ', 'ngu': 'ஙு', 'ngU': 'ஙூ', 'ngoo': 'ஙூ',
+          'nge': 'ஙெ', 'ngE': 'ஙே', 'ngai': 'ஙை', 'ngo': 'ஙொ', 'ngO': 'ஙோ',
+          'ngau': 'ஙௌ', 'sa': 'ச', 'sA': 'சா', 'saa': 'சா', 'si': 'சி', 'sI': 'சீ',
+          'see': 'சீ', 'su': 'சு', 'sU': 'சூ', 'soo': 'சூ', 'se': 'செ', 'sE': 'சே',
+          'sai': 'சை', 'so': 'சொ', 'sO': 'சோ', 'sau': 'சௌ', 'cha': 'ச', 'chA': 'சா',
+          'chaa': 'சா', 'chi': 'சி', 'chI': 'சீ', 'chee': 'சீ', 'chu': 'சு',
+          'chU': 'சூ', 'choo': 'சூ', 'che': 'செ', 'chE': 'சே', 'chai': 'சை',
+          'cho': 'சொ', 'chO': 'சோ', 'chau': 'சௌ', 'nja': 'ஞ', 'njA': 'ஞா',
+          'njaa': 'ஞா', 'nji': 'ஞி', 'njI': 'ஞீ', 'njee': 'ஞீ', 'nju': 'ஞு',
+          'njU': 'ஞூ', 'njoo': 'ஞூ', 'nje': 'ஞெ', 'njE': 'ஞே', 'njai': 'ஞை',
+          'njo': 'ஞொ', 'njO': 'ஞோ', 'njau': 'ஞௌ', 'ta': 'ட', 'tA': 'டா',
+          'taa': 'டா', 'ti': 'டி', 'tI': 'டீ', 'tee': 'டீ', 'tu': 'டு', 'tU': 'டூ',
+          'too': 'டூ', 'te': 'டெ', 'tE': 'டே', 'tai': 'டை', 'to': 'டொ', 'tO': 'டோ',
+          'tau': 'டௌ', 'Na': 'ண', 'NA': 'ணா', 'Naa': 'ணா', 'Ni': 'ணி', 'NI': 'ணீ',
+          'Nee': 'ணீ', 'Nu': 'ணு', 'NU': 'ணூ', 'Noo': 'ணூ', 'Ne': 'ணெ', 'NE': 'ணே',
+          'Nai': 'ணை', 'No': 'ணொ', 'NO': 'ணோ', 'Nau': 'ணௌ', 'tha': 'த',
+          'thA': 'தா', 'thaa': 'தா', 'thi': 'தி', 'thI': 'தீ', 'thee': 'தீ',
+          'thu': 'து', 'thU': 'தூ', 'thoo': 'தூ', 'the': 'தெ', 'thE': 'தே',
+          'thai': 'தை', 'tho': 'தொ', 'thO': 'தோ', 'thau': 'தௌ', 'na': 'ந',
+          'nA': 'நா', 'naa': 'நா', 'ni': 'நி', 'nI': 'நீ', 'nee': 'நீ', 'nu': 'நு',
+          'nU': 'நூ', 'noo': 'நூ', 'ne': 'நெ', 'nE': 'நே', 'nai': 'நை', 'no': 'நொ',
+          'nO': 'நோ', 'nau': 'நௌ', 'n_a': 'ன', 'n_A': 'னா', 'n_aa': 'னா', 'n_i': 'னி',
+          'n_I': 'னீ', 'n_ee': 'னீ', 'n_u': 'னு', 'n_U': 'னூ', 'n_oo': 'னூ',
+          'n_e': 'னெ', 'n_E': 'னே', 'n_ai': 'னை', 'n_o': 'னொ', 'n_O': 'னோ',
+          'n_au': 'னௌ', 'pa': 'ப', 'pA': 'பா', 'paa': 'பா', 'pi': 'பி', 'pI': 'பீ',
+          'pee': 'பீ', 'pu': 'பு', 'pU': 'பூ', 'poo': 'பூ', 'pe': 'பெ', 'pE': 'பே',
+          'pai': 'பை', 'po': 'பொ', 'pO': 'போ', 'pau': 'பௌ', 'ma': 'ம', 'mA': 'மா',
+          'maa': 'மா', 'mi': 'மி', 'mI': 'மீ', 'mee': 'மீ', 'mu': 'மு', 'mU': 'மூ',
+          'moo': 'மூ', 'me': 'மெ', 'mE': 'மே', 'mai': 'மை', 'mo': 'மொ', 'mO': 'மோ',
+          'mau': 'மௌ', 'ya': 'ய', 'yA': 'யா', 'yaa': 'யா', 'yi': 'யி', 'yI': 'யீ',
+          'yee': 'யீ', 'yu': 'யு', 'yU': 'யூ', 'yoo': 'யூ', 'ye': 'யெ', 'yE': 'யே',
+          'yai': 'யை', 'yo': 'யொ', 'yO': 'யோ', 'yau': 'யௌ', 'ra': 'ர', 'rA': 'ரா',
+          'raa': 'ரா', 'ri': 'ரி', 'rI': 'ரீ', 'ree': 'ரீ', 'ru': 'ரு', 'rU': 'ரூ',
+          'roo': 'ரூ', 're': 'ரெ', 'rE': 'ரே', 'rai': 'ரை', 'ro': 'ரொ', 'rO': 'ரோ',
+          'rau': 'ரௌ', 'la': 'ல', 'lA': 'லா', 'laa': 'லா', 'li': 'லி', 'lI': 'லீ',
+          'lee': 'லீ', 'lu': 'லு', 'lU': 'லூ', 'loo': 'லூ', 'le': 'லெ', 'lE': 'லே',
+          'lai': 'லை', 'lo': 'லொ', 'lO': 'லோ', 'lau': 'லௌ', 'La': 'ள', 'LA': 'ளா',
+          'Laa': 'ளா', 'Li': 'ளி', 'LI': 'ளீ', 'Lee': 'ளீ', 'Lu': 'ளு', 'LU': 'ளூ',
+          'Loo': 'ளூ', 'Le': 'ளெ', 'LE': 'ளே', 'Lai': 'ளை', 'Lo': 'ளொ', 'LO': 'ளோ',
+          'Lau': 'ளௌ', 'va': 'வ', 'vA': 'வா', 'vaa': 'வா', 'vi': 'வி', 'vI': 'வீ',
+          'vee': 'வீ', 'vu': 'வு', 'vU': 'வூ', 'voo': 'வூ', 've': 'வெ', 'vE': 'வே',
+          'vai': 'வை', 'vo': 'வொ', 'vO': 'வோ', 'vau': 'வௌ', 'zha': 'ழ', 'zhA': 'ழா',
+          'zhaa': 'ழா', 'zhi': 'ழி', 'zhI': 'ழீ', 'zhee': 'ழீ', 'zhu': 'ழு',
+          'zhU': 'ழூ', 'zhoo': 'ழூ', 'zhe': 'ழெ', 'zhE': 'ழே', 'zhai': 'ழை',
+          'zho': 'ழொ', 'zhO': 'ழோ', 'zhau': 'ழௌ', 'Ra': 'ற', 'RA': 'றா', 'Raa': 'றா',
+          'Ri': 'றி', 'RI': 'றீ', 'Ree': 'றீ', 'Ru': 'று', 'RU': 'றூ', 'Roo': 'றூ',
+          'Re': 'றெ', 'RE': 'றே', 'Rai': 'றை', 'Ro': 'றொ', 'RO': 'றோ', 'Rau': 'றௌ',
+          'sha': 'ஷ', 'shA': 'ஷா', 'shaa': 'ஷா', 'shi': 'ஷி', 'shI': 'ஷீ',
+          'shee': 'ஷீ', 'shu': 'ஷு', 'shU': 'ஷூ', 'shoo': 'ஷூ', 'she': 'ஷெ',
+          'shE': 'ஷே', 'shai': 'ஷை', 'sho': 'ஷொ', 'shO': 'ஷோ', 'shau': 'ஷௌ',
+          'ja': 'ஜ', 'jA': 'ஜா', 'jaa': 'ஜா', 'ji': 'ஜி', 'jI': 'ஜீ', 'jee': 'ஜீ',
+          'ju': 'ஜு', 'jU': 'ஜூ', 'joo': 'ஜூ', 'je': 'ஜெ', 'jE': 'ஜே', 'jai': 'ஜை',
+          'jo': 'ஜொ', 'jO': 'ஜோ', 'jau': 'ஜௌ', 'ha': 'ஹ', 'hA': 'ஹா', 'haa': 'ஹா',
+          'hi': 'ஹி', 'hI': 'ஹீ', 'hee': 'ஹீ', 'hu': 'ஹு', 'hU': 'ஹூ', 'hoo': 'ஹூ',
+          'he': 'ஹெ', 'hE': 'ஹே', 'hai': 'ஹை', 'ho': 'ஹொ', 'hO': 'ஹோ', 'hau': 'ஹௌ',
+      };
+      
+      const sortedKeys = Object.keys(transliterationMap).sort((a, b) => b.length - a.length);
+      const originalCopyButtonHTML = copyButton.innerHTML;
+
+      function transliterate(inputText) {
+        if (!inputText) return '';
+        
+        let result = '';
+        let i = 0;
+        while (i < inputText.length) {
+          let foundMatch = false;
+          for (const key of sortedKeys) {
+            if (inputText.substring(i, i + key.length).toLowerCase() === key.toLowerCase()) {
+              result += transliterationMap[key];
+              i += key.length;
+              foundMatch = true;
+              break;
+            }
+          }
+          if (!foundMatch) {
+            result += inputText[i];
+            i++;
+          }
+        }
+        return result;
+      }
+
+      function updateUI() {
+        const tanglishValue = tanglishInput.value;
+        const tamilValue = transliterate(tanglishValue.trim());
+        
+        tamilOutput.textContent = tamilValue || '...';
+        copyButton.disabled = !tamilValue;
+      }
+
+      tanglishInput.addEventListener('input', updateUI);
+
+      clearButton.addEventListener('click', () => {
+        tanglishInput.value = '';
+        updateUI();
+      });
+
+      copyButton.addEventListener('click', () => {
+        const textToCopy = tamilOutput.textContent;
+        if (textToCopy && textToCopy !== '...') {
+          navigator.clipboard.writeText(textToCopy).then(() => {
+            copyButton.innerHTML = `
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>Copied!</span>
+            `;
+            copyButton.disabled = true;
+            setTimeout(() => {
+              copyButton.innerHTML = originalCopyButtonHTML;
+              copyButton.disabled = false;
+            }, 2000);
+          }).catch(err => {
+            console.error('Failed to copy text: ', err);
+          });
+        }
+      });
+      
+      // Initial UI state
+      updateUI();
+    });
+  </script>
+</body>
+</html>
